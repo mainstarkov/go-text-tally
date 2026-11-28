@@ -1,5 +1,7 @@
 # Text Tally
 
+**[Попробовать демо](https://mainstarkov.github.io/portfolio/play/?project=go-text-tally)**
+
 Подсчитывает число строк, слов и символов в локальном UTF-8-файле.
 
 [Открыть демо](https://mainstarkov.github.io/go-text-tally/)
